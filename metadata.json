@@ -1,0 +1,6 @@
+{
+  "name": "TempMal.com",
+  "description": "Temporary Email That Shields Your Real Mailbox. Create a free disposable email address instantly and receive emails online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
